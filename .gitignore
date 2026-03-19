@@ -10,9 +10,6 @@ build/
 venv/
 env/
 
-outputs/*.png
-outputs/*.jpg
-
 .DS_Store
 .idea/
 .vscode/
